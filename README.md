@@ -8,19 +8,21 @@
 
 WaEnhancer X is an open-source Xposed/LSPosed module for rooted Android that enhances WhatsApp and WhatsApp Business with privacy controls, anti-delete recovery, view-once media tools, interface customization, and productivity features—without repackaging the official app.
 
-👉 [![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/WaEnhancerX/WaEnhancerX) 👈
+**[WaEnhancer X source code on GitHub](https://github.com/WaEnhancerX/WaEnhancer)**
+
+This Xposed module listing provides APK releases for WaEnhancer X. The main GitHub repository hosts the public source code and issue tracker.
 
 [![Android Platform](https://img.shields.io/badge/Platform-Android%20API%2024%2B-3DDC84?style=flat&logo=android&logoColor=white)](https://developer.android.com)
 [![Framework](https://img.shields.io/badge/Framework-LSPosed%20%7C%20Zygisk-orange?style=flat)](https://github.com/JingMatrix/LSPosed)
-[![WaEnhancerX Downloads](https://img.shields.io/github/downloads/WaEnhancerX/WaEnhancerX/total.svg?label=GitHub%20Downloads&color=blue)](https://github.com/WaEnhancerX/WaEnhancerX/releases)
+[![WaEnhancerX Downloads](https://img.shields.io/github/downloads/WaEnhancerX/WaEnhancer/total.svg?label=GitHub%20Downloads&color=blue)](https://github.com/WaEnhancerX/WaEnhancer/releases)
 [![LSPosed Repo Downloads](https://img.shields.io/github/downloads/xposed-Modules-Repo/com.waenhancer/total.svg?label=LSPosed%20Repo%20Downloads&color=purple)](https://github.com/xposed-Modules-Repo/com.waenhancer/releases)
 [![Telegram](https://telegram-badge.pages.dev/api/telegram-badge?channelId=@waenhancerx&label=WaEnhancerX%20Updates&showOnline=true)](https://t.me/waenhancerx)
 [![Telegram](https://telegram-badge.pages.dev/api/telegram-badge?channelId=@waenhancerxhub&label=WaEnhancerX%20Hub&showOnline=true)](https://t.me/waenhancerxhub)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-[![Development Status](https://img.shields.io/badge/Status-Active%20Development-success.svg)](https://github.com/WaEnhancerX/WaEnhancerX)
+[![Development Status](https://img.shields.io/badge/Status-Active%20Development-success.svg)](https://github.com/WaEnhancerX/WaEnhancer)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-**[Latest Release](https://github.com/WaEnhancerX/WaEnhancerX/releases/latest)** · **[Telegram Community](https://t.me/waenhancerx)** · **[Documentation](docs/ARCHITECTURE.md)** · **[Report Bug](https://github.com/WaEnhancerX/WaEnhancerX/issues)**
+**[Latest Release](https://github.com/WaEnhancerX/WaEnhancer/releases/latest)** · **[Telegram Community](https://t.me/waenhancerx)** · **[Documentation](docs/ARCHITECTURE.md)** · **[Report Bug](https://github.com/WaEnhancerX/WaEnhancer/issues)**
 
 </div>
 
@@ -28,7 +30,7 @@ WaEnhancer X is an open-source Xposed/LSPosed module for rooted Android that enh
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/chart?repos=waenhancerx/waenhancerx&type=date&legend=top-left)](https://www.star-history.com/?repos=waenhancerx%2Fwaenhancerx&type=date&legend=top-left)
+[![Star History Chart](https://api.star-history.com/chart?repos=WaEnhancerX/WaEnhancer&type=date&legend=top-left)](https://www.star-history.com/?repos=WaEnhancerX%2FWaEnhancer&type=date&legend=top-left)
 
 ---
 
@@ -148,7 +150,7 @@ The [manifest](app/src/main/AndroidManifest.xml) declares the Xposed metadata an
 ## Installation Guide
 
 1. **Download:** Select the desired Debug or Release APK from
-   [GitHub Releases](https://github.com/WaEnhancerX/WaEnhancerX/releases) and read
+   [GitHub Releases](https://github.com/WaEnhancerX/WaEnhancer/releases) and read
    that release's notes.
 2. **Install:** Install the APK on the Android device.
 3. **Activate:** Enable WaEnhancerX in the loaded framework's manager.
@@ -181,8 +183,8 @@ licensing commit, so recursive submodule initialization alone cannot supply it.
 Builders with access must obtain it separately:
 
 ```bash
-git clone https://github.com/WaEnhancerX/WaEnhancerX.git
-cd WaEnhancerX
+git clone https://github.com/WaEnhancerX/WaEnhancer.git
+cd WaEnhancer
 git clone https://github.com/mubashardev/waex-licensing.git licensing
 ```
 
@@ -234,38 +236,38 @@ Thanks go to these wonderful people ([emoji key](https://allcontributors.org/doc
         <img src="https://avatars.githubusercontent.com/u/72978007?v=4" width="100px" alt="Mubashar Dev" /><br />
         <sub><b>Mubashar Dev</b></sub>
       </a><br />
-      <a href="https://github.com/WaEnhancerX/WaEnhancerX/commits?author=mubashardev" title="Code">💻</a>
-      <a href="https://github.com/WaEnhancerX/WaEnhancerX/pulls?q=is%3Apr+author%3Amubashardev" title="Project Management">📆</a>
-      <a href="https://github.com/WaEnhancerX/WaEnhancerX/commits?author=mubashardev" title="Documentation">📖</a>
-      <a href="https://github.com/WaEnhancerX/WaEnhancerX/releases" title="Maintenance">🚧</a>
+      <a href="https://github.com/WaEnhancerX/WaEnhancer/commits?author=mubashardev" title="Code">💻</a>
+      <a href="https://github.com/WaEnhancerX/WaEnhancer/pulls?q=is%3Apr+author%3Amubashardev" title="Project Management">📆</a>
+      <a href="https://github.com/WaEnhancerX/WaEnhancer/commits?author=mubashardev" title="Documentation">📖</a>
+      <a href="https://github.com/WaEnhancerX/WaEnhancer/releases" title="Maintenance">🚧</a>
     </td>
     <td align="center" valign="top" width="180">
       <a href="https://github.com/TheKillerMax">
         <img src="https://avatars.githubusercontent.com/u/70108066?v=4" width="100px" alt="TheKillerMax" /><br />
         <sub><b>TheKillerMax</b></sub>
       </a><br />
-      <a href="https://github.com/WaEnhancerX/WaEnhancerX/commits?author=TheKillerMax" title="Code">💻</a>
-      <a href="https://github.com/WaEnhancerX/WaEnhancerX/pulls?q=is%3Apr+author%3ATheKillerMax" title="Testing">⚠️</a>
-      <a href="https://github.com/WaEnhancerX/WaEnhancerX/commits?author=TheKillerMax" title="Documentation">📖</a>
+      <a href="https://github.com/WaEnhancerX/WaEnhancer/commits?author=TheKillerMax" title="Code">💻</a>
+      <a href="https://github.com/WaEnhancerX/WaEnhancer/pulls?q=is%3Apr+author%3ATheKillerMax" title="Testing">⚠️</a>
+      <a href="https://github.com/WaEnhancerX/WaEnhancer/commits?author=TheKillerMax" title="Documentation">📖</a>
     </td>
     <td align="center" valign="top" width="180">
       <a href="https://github.com/wilsonmilson">
         <img src="https://avatars.githubusercontent.com/u/98002834?v=4" width="100px" alt="wilson meow" /><br />
         <sub><b>wilson meow</b></sub>
       </a><br />
-      <a href="https://github.com/WaEnhancerX/WaEnhancerX/pull/49" title="Translation">🌍</a>
+      <a href="https://github.com/WaEnhancerX/WaEnhancer/pull/49" title="Translation">🌍</a>
     </td>
     <td align="center" valign="top" width="180">
       <a href="https://github.com/damjang">
         <img src="https://avatars.githubusercontent.com/u/1283609?v=4" width="100px" alt="damjang" /><br />
         <sub><b>damjang</b></sub>
       </a><br />
-      <a href="https://github.com/WaEnhancerX/WaEnhancerX/pull/58" title="Translation">🌍</a>
+      <a href="https://github.com/WaEnhancerX/WaEnhancer/pull/58" title="Translation">🌍</a>
     </td>
   </tr>
 </table>
 
-See the complete [GitHub contribution history](https://github.com/WaEnhancerX/WaEnhancerX/graphs/contributors).
+See the complete [GitHub contribution history](https://github.com/WaEnhancerX/WaEnhancer/graphs/contributors).
 
 <div align="center">
 
